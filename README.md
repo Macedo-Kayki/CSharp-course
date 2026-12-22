@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Macedo-Kayki/CSharp/commits/main"><img src="https://img.shields.io/github/last-commit/Macedo-Kayki/CSharp?style=for-the-badge&color=blueviolet" alt="Last Commit"></a>
-  <a href="https://github.com/Macedo-Kayki/CSharp/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Macedo-Kayki/CSharp?style=for-the-badge&color=green" alt="License"></a>
-  <img src="https://img.shields.io/github/repo-size/Macedo-Kayki/CSharp?style=for-the-badge&color=orange" alt="Repo Size">
+  <a href="https://github.com/Macedo-Kayki/CSharp-course/commits/main"><img src="https://img.shields.io/github/last-commit/Macedo-Kayki/CSharp-course?style=for-the-badge&color=blueviolet" alt="Last Commit"></a>
+  <a href="https://github.com/Macedo-Kayki/CSharp-course/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Macedo-Kayki/CSharp-course?style=for-the-badge&color=green" alt="License"></a>
+  <img src="https://img.shields.io/github/repo-size/Macedo-Kayki/CSharp-course?style=for-the-badge&color=orange" alt="Repo Size">
 </p>
 
 <hr>
@@ -65,3 +65,20 @@ Feel free to fork this repository, suggest better solutions, or add new challeng
 <p align="center">
   Did you like this repository? Leave a star! ⭐
 </p>
+
+## Study path
+
+1. Start with the string exercises in the table above, then try combinations and sliding windows.
+2. Explore [Pedido](Estudos/Pedido.cs). The class validates each item and uses LINQ Sum to add decimal subtotals.
+3. Follow [the API](Estudos/Program.cs) from GET /pedido to the asynchronous JSON reader. Cancellation flows from the request to the file reader.
+
+### Study example with .NET 8 SDK
+
+From the repository root, run the [checks](Estudos/Testes.cs) and start the local API.
+
+```sh
+dotnet run --project Estudos -- --test
+dotnet run --project Estudos -- --urls http://127.0.0.1:5187
+```
+
+Open http://127.0.0.1:5187/pedido in a browser. Two notebooks at 12.50 and a pen at 3.75 produce `{"total":28.75}`. Change a quantity in [itens.json](Estudos/itens.json) and refresh. Restore the sample before running the checks again. Stop the server with Ctrl+C.
